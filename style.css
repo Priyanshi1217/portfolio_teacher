@@ -596,3 +596,91 @@ footer p {
     font-size: 15px;
     transition: 0.3s;
 }
+
+/* Teaching & Organisations Layout */
+.teaching-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    align-items: stretch;
+}
+
+.teaching-levels,
+.organisations {
+    background-color: #FFFFFF;
+    padding: 30px;
+    border: 1px solid #E5E9EF;
+    border-top: 4px solid #426B91;
+    border-radius: 7px;
+}
+
+.teaching-layout .section-heading {
+    text-align: left;
+    margin-bottom: 25px;
+}
+
+.teaching-layout .section-heading h2 {
+    font-size: 23px;
+    color: #172B4D;
+}
+
+.teaching-layout .section-description {
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* Learning Level Blocks */
+.level-item {
+    padding: 15px;
+    margin-bottom: 12px;
+    background-color: #F1F4F7;
+    border-radius: 5px;
+    border: 1px solid #E5E9EF;
+}
+
+.level-item:last-child {
+    margin-bottom: 0;
+}
+
+.level-item h3 {
+    color: #426B91;
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 7px;
+}
+
+.level-item p {
+    color: #687386;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* Organisations */
+.organisation-group {
+    margin-top: 25px;
+}
+
+.organisation-item {
+    padding: 13px 15px;
+    margin-bottom: 10px;
+    background-color: #F1F4F7;
+    border-radius: 5px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .teaching-layout {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+}
+.organisation-item h3 {
+    color: #426B91;
+    font-size: 15px;
+    margin-bottom: 6px;
+}
+.organisations .organisation-item p {
+    color: #687386 !important;
+    font-size: 14px;
+    font-weight: 400;
+}
